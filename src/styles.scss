@@ -1,0 +1,39 @@
+/* You can add global styles to this file, and also import other style files */
+$btn-primary-color: #1ea7fb;
+$btn-primary-color-hover: #1b96e2;
+$btn-outline-secondary: #353639;
+$font-family-sora: 'Sora', sans-serif;
+$font-family-heebo: 'Heebo', sans-serif;
+$font-family-figtree: 'Figtree', sans-serif;
+$secondary-color: #1a1a1a;
+$navbar-txt-color: #353639;
+$navbar-txt-color-hover: #1ea7fb;
+$txt-primary-color: #1ea7fb;
+$txt-color-white: #ffffff;
+$product-card-bg: #353639;
+$badge-sale-bg-color: #EA3761;
+$footer-link-color: #ffffff;
+$footer-link-hover-color: #1ea7fb;
+
+
+
+
+.secondary-color{
+    color: $secondary-color !important;
+}
+.txt-primary-color{
+    color: $txt-primary-color !important;
+}
+.txt-color-white{
+    color: $txt-color-white !important;
+}
+.btn-primary{
+    background-color: $btn-primary-color !important;
+    border: none !important;
+}
+.font-family-sora{
+    font-family: $font-family-sora !important;
+}
+.font-family-figtree{
+    font-family: $font-family-figtree !important;
+}

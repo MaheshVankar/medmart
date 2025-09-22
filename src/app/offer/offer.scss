@@ -1,0 +1,41 @@
+@import '../../styles';
+
+.first-order{
+  background-image: url('/assets/images/capsule.svg'); 
+  height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  justify-content: flex-end;
+  background-position: -100px 0px;
+  
+    .btn-primary{
+        font-size: 14px;
+        
+        &:hover {
+        background-color: $btn-primary-color-hover !important;
+        text-decoration: none;
+        color: white;
+    }
+    }
+}
+.card-bg-color{
+    background-color: #F4F5F7;
+}
+.stateimg{
+    position: absolute !important;
+    right: 5px;
+    width: 59%;
+    bottom: 0;
+}
+.bg-offer-glouse{
+    background-image: url('/assets/images/glouse.png');
+    background-size: cover;
+    background-position: center;
+    height: 342px;
+}
+.thermometer-card{
+    background-image: url('/assets/images/getdigitalthermometer.svg');
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+}

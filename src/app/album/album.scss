@@ -1,0 +1,57 @@
+@import '../../styles';
+.card-body-container{
+    .bgimage1{
+        background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), url('/assets/images/1.jpg');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        height: 163px;
+        background-size: 396%;
+        background-position-x: -113%;
+        background-position-y: 16%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+    }
+        .bgimage2{
+        background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), url('/assets/images/1.jpg');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        height: 163px;
+        background-size: 396%;
+        background-position-x: -65%;
+        background-position-y: 16%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+    }
+        .bgimage3{
+        background-color: #1DA7FB;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        height: 163px;
+        background-size: 396%;
+        background-position-x: -65%;
+        background-position-y: 16%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+            .text-body-secondary{
+            color: #e7e7e7 !important;
+            }
+        
+    }
+    .card-text{
+        font-family: 'Sora', sans-serif;
+        font-size: 24px;
+        letter-spacing: -1px;
+    }
+    .text-body-secondary{
+        color: #B9B9B9 !important;
+    }
+}

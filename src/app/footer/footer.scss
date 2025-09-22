@@ -1,0 +1,12 @@
+@import '../../styles';
+
+footer{
+
+    a{
+        color: $footer-link-color !important;
+        &:hover{
+            color: $footer-link-hover-color !important;
+        }
+    }
+  
+}
