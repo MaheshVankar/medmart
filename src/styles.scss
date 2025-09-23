@@ -37,3 +37,15 @@ $footer-link-hover-color: #1ea7fb;
 .font-family-figtree{
     font-family: $font-family-figtree !important;
 }
+
+
+@media screen and (max-width: 768px) {
+    .h1img {
+        max-width: 100%;
+    }
+    .mobile-cart-badge{
+            left: 6px !important;
+            top: 18px  !important;
+    }
+
+}

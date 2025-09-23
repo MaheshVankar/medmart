@@ -38,4 +38,20 @@
     background-size: cover;
     background-position: center;
     height: 100%;
+    background-color: #F4F5F7;
+}
+
+@media (max-width: 991.98px) {
+  .thermometer-card {
+    height: 348px;
+
+  }
+  .first-order{
+    height: 360px;
+    background-position: 0px 0px;
+  }
+  .pb-touch-5 { padding-bottom: 15px !important; }
+.mt-touch-25 { margin-top: 25px !important; }
+.pt-touch-10 { padding-top: 10px !important; }
+
 }

@@ -55,3 +55,8 @@
         color: #B9B9B9 !important;
     }
 }
+@media (max-width: 991.98px) {
+.pb-touch-5 { padding-bottom: 15px !important; }
+.pt-touch-5 { padding-top: 15px !important; }
+.justify-content-center-mobile { justify-content: center !important; }
+}

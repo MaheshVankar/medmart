@@ -9,6 +9,7 @@ h1 {
     margin: 0 auto;
 
 }
+
 .btn-primary {
     background-color: $btn-primary-color;
     width: 233px;
@@ -46,8 +47,44 @@ h1 {
 }
 .custom-bottom{
     bottom: -100px !important;
+   
+
+}
+.sanitizer{
+     background-image: url(/assets/images/sanitizer.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right;
+    width: 40%;
+    height: 40%;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+.mask{
+     background-image: url(/assets/images/mask.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left;
+    width: 40%;
+    height: 40%;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+.syringe{
+     background-image: url(/assets/images/syringe.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left;
+    width: 30%;
+    height: 30%;
+    background-repeat: no-repeat;
+    z-index: -1;
 }
 .pills{
     right: -26px !important;
     top: 14% !important;
+     background-image: url(/assets/images/pills.svg);
+     width: 30%;
+     height: 30%;
+     background-repeat: no-repeat;
 }
